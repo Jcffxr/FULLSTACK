@@ -1,0 +1,139 @@
+/* === App.css === */
+
+/* Fuente general y fondo */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(120deg, #d9e7ff, #f2f6ff);
+  color: #222;
+  min-height: 100vh;
+}
+
+/* Contenedor principal */
+div {
+  box-sizing: border-box;
+}
+
+/* === Contenedor de la app === */
+.app-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.app-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* === Título === */
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+/* === Formulario === */
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+input[type="text"],
+input[type="search"] {
+  padding: 0.6rem 0.8rem;
+  width: 70%;
+  border: 2px solid #a8c1ff;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+input:focus {
+  border-color: #4b6eff;
+  box-shadow: 0 0 6px rgba(75, 110, 255, 0.3);
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  background: #4b6eff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: #3353e2;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* === Lista de items === */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #f7f9ff;
+  margin-bottom: 0.5rem;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+li:hover {
+  background: #eaf0ff;
+  transform: translateX(3px);
+}
+
+/* === Texto dentro de la lista === */
+li small {
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+
+/* === Mensaje cuando no hay items === */
+.no-items {
+  text-align: center;
+  color: #6c757d;
+  margin-top: 1rem;
+}
+
+/* === Responsivo === */
+@media (max-width: 480px) {
+  .app-container {
+    margin: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  input[type="text"] {
+    width: 65%;
+  }
+
+  button {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+}
